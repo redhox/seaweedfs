@@ -1,0 +1,14 @@
+{
+  "identities": [
+    {
+      "name": "admin",
+      "credentials": [
+        {
+          "accessKey": "GKa561a19b5bb54fe0af4ceb88",
+          "secretKey": "b470975eec93b47edcc5eaf974ee671e70ec34d73b234a4501cd5253c1e82c64"
+        }
+      ],
+      "actions": ["Admin", "Read", "Write"]
+    }
+  ]
+}
